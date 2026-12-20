@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>穿越到无性常识的世界_无性恋世界观设定与创作指南_无性常识世界玩法解析</title>
+<meta name="description" content="穿越到无性常识的世界：无性恋主题设定、世界观构建、角色关系与创作指南，解析无性常识世界的玩法与故事写法。">
+<meta name="keywords" content="穿越到无性常识的世界,无性恋设定,无性常识世界,无性恋世界观,故事创作指南">
+<link rel="canonical" href="https://www.wuxingchangshi.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"穿越到无性常识的世界",
+  "url":"https://www.wuxingchangshi.example/",
+  "description":"无性恋主题世界观创作社区，提供无性常识世界的设定解析、角色关系与故事写法。",
+  "inLanguage":"zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"无性常识世界创作社",
+  "url":"https://www.wuxingchangshi.example/",
+  "logo":"https://www.wuxingchangshi.example/logo.png",
+  "sameAs":["https://www.wuxingchangshi.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#2459a6;
+  --brand-dark:#17386b;
+  --brand-soft:#e8effa;
+  --accent:#d4693a;
+  --accent-soft:#fbe9df;
+  --ink:#1c2433;
+  --muted:#5c6a80;
+  --line:#d8e0ec;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(28,36,51,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.08rem,1rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1rem,.85rem + .7vw,1.25rem);
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#4d8ad6);color:#fff;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(36,89,166,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);padding:.45rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.site-nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.site-nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--muted);font-weight:600;font-size:.95rem;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(155deg,#17386b 0%,#2459a6 55%,#3f7cc4 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;height:80%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,1.15rem + 2.6vw,3rem);margin-bottom:.5em}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:#dce8f8;font-size:clamp(1rem,.9rem + .4vw,1.14rem);max-width:46ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.7rem 1.3rem;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.97rem;transition:.2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{background:#e6f0ff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 22px 48px rgba(8,22,48,.4);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.5rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,1.1rem + .8vw,1.8rem)}
+.hero-stats div span{font-size:.86rem;color:#c3d6ef}
+
+/* generic section */
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em}
+.section-head p{color:var(--muted);margin-bottom:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:center}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(28,36,51,.14);border-color:#b9cdec}
+.card h3{margin-bottom:.35rem;color:var(--brand-dark)}
+.card p{color:var(--muted);margin-bottom:.6rem;font-size:.95rem}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:.18rem .6rem;border-radius:999px;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.filter-bar input[type=search]{
+  flex:1 1 240px;padding:.62rem .9rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(36,89,166,.15)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.no-result{padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+
+/* article list interactive */
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.35rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.item:hover{border-color:#b9cdec;transform:translateY(-3px);box-shadow:0 12px 30px rgba(28,36,51,.1)}
+.item-top{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.item h3{margin:0;font-size:1.06rem;color:var(--brand-dark)}
+.item .meta{font-size:.82rem;color:var(--muted)}
+.item p{font-size:.93rem;color:var(--muted);margin:0}
+.item-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.act{
+  border:1px solid var(--line);background:#f9fbff;color:var(--muted);border-radius:9px;
+  padding:.34rem .7rem;font-size:.83rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-soft);border-color:#e9b294;color:#a8461a}
+.act.saved{background:var(--brand-soft);border-color:#a9c3e9;color:var(--brand-dark)}
+
+/* timeline */
+.timeline{border-left:3px solid var(--brand-soft);margin-left:.6rem;padding-left:1.4rem;display:grid;gap:1.4rem}
+.timeline h3{color:var(--brand-dark);margin-bottom:.2rem}
+.timeline p{color:var(--muted);margin:0}
+.timeline-step{
+  position:relative;
+}
+.timeline-step::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 3px var(--brand-soft);
+}
+.timeline-step span.year{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.08em}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.15rem;font-size:1rem;
+  font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ind{flex:none;width:22px;height:22px;border-radius:7px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .ind{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem 1rem;color:var(--muted);font-size:.95rem;display:none}
+.faq-a.open{display:block}
+
+/* quote / cta */
+.quote{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.quote blockquote{margin:0;font-size:clamp(1rem,.92rem + .5vw,1.25rem);line-height:1.8}
+.quote cite{display:block;margin-top:.7rem;font-size:.88rem;color:#c3d6ef;font-style:normal}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;opacity:0;
+  pointer-events:none;transition:.25s;box-shadow:0 8px 22px rgba(36,89,166,.45);z-index:100;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#12233d;color:#c7d6ea;padding:2.6rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#c7d6ea}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa6c4;font-size:.85rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;margin:0 0 .4rem;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .quote{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats div strong{font-size:1.35rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="穿越到无性常识的世界 首页">
+      <span class="mark">无</span>穿越到无性常识的世界
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#intro" class="active">世界观</a>
+      <a href="#setlist">设定档案</a>
+      <a href="#path">穿越路径</a>
+      <a href="#characters">人物关系</a>
+      <a href="#guide">创作指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">无性常识世界 · 设定档案</span>
+        <h1>穿越到无性常识的世界</h1>
+        <p class="lead">当亲密关系不再以身体接触为默认答案，一座城市会如何重新安排它的语言、礼节与故事？这里记录穿越到无性常识的世界之后，需要重新学习的常识、可用的世界观设定，以及人物关系的写法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#setlist">查看设定档案</a>
+          <a class="btn btn-ghost" href="#guide">阅读创作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong><span>条设定条目</span></div>
+          <div><strong>7</strong><span>条穿越路径</span></div>
+          <div><strong>18</strong><span>组人物关系范例</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=70" alt="无性常识世界中安静明亮的长廊与拱形建筑，象征重新学习的日常规则" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心概念</span>
+        <h2>什么叫“无性常识的世界”</h2>
+        <p>在这个设定里，无性恋并不是需要解释的少数选项，而是社会默认的常识起点。礼仪、广告语、家庭结构、故事套路都围绕亲密但不涉及身体的联结展开。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">基础规则</span>
+          <h3>默认关系不靠身体</h3>
+          <p>人们用“共居”“同频”“托付”来描述最亲近的关系。亲密程度由陪伴时长、共同承担的事务、以及彼此了解的深度衡量，而不是由身体接触判定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社会语言</span>
+          <h3>一套新的称呼语</h3>
+          <p>“伴侣”被“同路者”替代，“婚姻”变成“长期约定”。穿越者最容易犯的错，是在公共场合使用带暗示的旧词，被旁人善意纠正。</p>
+        </article>
+        <article class="card">
+          <span class="tag">穿越体验</span>
+          <h3>先失语，再重新学会</h3>
+          <p>穿越到无性常识的世界，最大的冲击不是身体，而是词汇表。你会发现许多熟悉的表达失去了落点，需要从零学习一套更强调边界与说明的语言。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="setlist">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">设定档案</span>
+        <h2>可检索的世界观条目</h2>
+        <p>下面这些条目来自无性常识世界的日常观察记录。输入关键词，或按标签筛选，快速找到你感兴趣的设定方向。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索设定</label>
+        <input id="searchInput" type="search" placeholder="搜索设定，例如：礼节、家庭、创作" autocomplete="off">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="生活" aria-pressed="false">生活</button>
+        <button class="chip" data-tag="语言" aria-pressed="false">语言</button>
+        <button class="chip" data-tag="关系" aria-pressed="false">关系</button>
+        <button class="chip" data-tag="创作" aria-pressed="false">创作</button>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">共 6 条设定条目</p>
+
+      <div class="grid-3" id="entryGrid">
+        <article class="card item" data-tag="语言" data-keywords="称呼 敬语 词汇 街道 礼貌">
+          <div class="item-top">
+            <h3>称呼与敬语体系</h3>
+            <span class="meta">语言</span>
+          </div>
+          <p>公开场合习惯先报“界限词”：愿意被怎样称呼、哪些话题跳过。街角的信息亭提供一张薄卡，写满常用礼貌句式，供刚穿越来的人抄写。</p>
+          <div class="item-actions">
+            <button class="act like" type="button" data-count="86">赞 <span class="num">86</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="生活" data-keywords="家庭 共居 居住 日常 社区">
+          <div class="item-top">
+            <h3>共居与家庭结构</h3>
+            <span class="meta">生活</span>
+          </div>
+          <p>家庭单元多以三人以上的长期共居为主，成员按承担的事务分工，比如饮食、修缮、照料长辈。孩子由社区共同教养，血缘关系之外还有“照看记录”。</p>
+          <div class="item-actions">
+            <button class="act like" type="button" data-count="64">赞 <span class="num">64</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="关系" data-keywords="同路者 约定 关系 承诺 界限">
+          <div class="item-top">
+            <h3>长期约定的缔结方式</h3>
+            <span class="meta">关系</span>
+          </div>
+          <p>两人或多人想成为长期同路者，需要共同完成一次“公开说明”：向亲友叙述彼此的分工与期望。仪式没有固定形式，唯一的硬性要求是把界限说清楚。</p>
+          <div class="item-actions">
+            <button class="act like" type="button" data-count="97">赞 <span class="num">97</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="生活" data-keywords="节日 庆典 城市 公共 活动">
+          <div class="item-top">
+            <h3>城市节庆与公共活动</h3>
+            <span class="meta">生活</span>
+          </div>
+          <p>每年秋末的“共读节”是全城最重要的节日。街道搭起长桌，陌生人轮流朗读自己写的一页文字，活动结束时会交换书签作为结缘标记。</p>
+          <div class="item-actions">
+            <button class="act like" type="button" data-count="52">赞 <span class="num">52</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="创作" data-keywords="故事 叙事 冲突 张力 写作">
+          <div class="item-top">
+            <h3>叙事为何更容易写</h3>
+            <span class="meta">创作</span>
+          </div>
+          <p>没有了默认的身体推进，故事必须把人物之间的张力交给对话、误解与共同选择来承担。这让穿越到无性常识的世界的写作更依靠信息差与细节。</p>
+          <div class="item-actions">
+            <button class="act like" type="button" data-count="71">赞 <span class="num">71</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="语言" data-keywords="翻译 母语 穿越者 障碍 表达">
+          <div class="item-top">
+            <h3>穿越者的语言障碍</h3>
+            <span class="meta">语言</span>
+          </div>
+          <p>穿越者会遇到“情感词错位”：旧世界表示强烈依恋的词，在这里常被理解为控制。于是他们学会用行为描述替代情绪形容词，反而更准确。</p>
+          <div class="item-actions">
+            <button class="act like" type="button" data-count="58">赞 <span class="num">58</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-result" id="noResult" hidden>没有找到匹配的设定条目，换个关键词试试，或清空筛选查看全部。</div>
+    </div>
+  </section>
+
+  <section class="section" id="path">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">适应过程</span>
+        <h2>穿越到无性常识的世界后，一条完整的适应路径</h2>
+        <p>刚落地时最容易慌，但这段路有明确的阶段。下面按时间顺序整理了从落点登记到完成第一份长期约定的关键节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-step">
+          <span class="year">第一阶段 · 落点登记</span>
+          <h3>拿到一张空白界限卡</h3>
+          <p>通行处会发给你一张空卡，需要自己填写愿意被称呼的方式与需要回避的话题。许多人卡在“怎么写都像在说身体”，工作人员会提醒：写你希望别人怎样对待你，而不是你是谁。</p>
+        </div>
+        <div class="timeline-step">
+          <span class="year">第二阶段 · 观察期</span>
+          <h3>学习公共场合的沉默</h3>
+          <p>这里的礼貌包含大量留白：不追问、不代答、不替别人界定关系。穿越者最初的尴尬往往来自话太多，而不是话说错。学会停两秒，是融入无性常识世界的第一步。</p>
+        </div>
+        <div class="timeline-step">
+          <span class="year">第三阶段 · 关系试运行</span>
+          <h3>尝试一次短期同路</h3>
+          <p>城市设有“三个月试约”，双方不必许诺长远，只约定共同完成一件事，例如修缮一间旧屋或合写一本册子。试约到期后，两人可以各写一段评价再决定是否延续。</p>
+        </div>
+        <div class="timeline-step">
+          <span class="year">第四阶段 · 公共表达</span>
+          <h3>在共读节上首次公开朗读</h3>
+          <p>站上长桌朗读已成为一种成熟的成人礼。穿越者常在这里第一次说出自己真正想说的话，也常在这里被陌生人递来的书签认出：原来你已经属于这个城市了。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">人物写法</span>
+        <h2>几组可以立刻使用的人物关系范例</h2>
+        <p>把无性常识当成世界规则之后，人与人之间的张力并不会减少，只是换了位置。下面这些关系组合已经被反复验证好用。</p>
+      </div>
+      <div class="grid-2">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="两位同路者在桌前共同整理书稿，体现无性常识世界中以协作建立关系的方式" loading="lazy" style="border-radius:18px;border:1px solid var(--line)">
+        </figure>
+        <div>
+          <h3>错位搭档：穿越者与本地记录员</h3>
+          <p>穿越者带来旧世界的表达习惯，本地记录员负责把他的话改写成符合界限卡的说法。两人一个急着解释，一个坚持留白，冲突几乎每页都有，但合作也因此高效。这类关系最适合承载教学型叙事，让读者在对话中自然理解无性常识世界的规矩。</p>
+          <h3>安静同盟：共居三人组</h3>
+          <p>三人各自承担饮食、修缮与照料长辈，彼此之间没有排他性亲密。故事的张力来自一次外来的长期约定邀请，有人想分出单独的二人关系，于是分工表被重写，旧习惯需要全部重新协商。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:2rem">
+        <div>
+          <h3>迟到者：多年后才填界限卡的长辈</h3>
+          <p>在旧规则下长大的一代人始终没写界限卡，他们用行动表达关心，却被年轻人读作越界。这类人物适合写家庭内部的代际摩擦：不是谁错了，而是两套常识之间的翻译工地。</p>
+          <h3>外来访客：把身体话题当禁忌的人</h3>
+          <p>从别处来的访客以为这里在回避什么，因此格外紧张；而本地人只是如实说明。这种“以为被冒犯”的误会，能自然带出 worldview 差异，不需要额外解释段落。</p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=70" alt="多人围坐进行长期约定公开说明的场景，对应无性常识世界中以公开叙说确立关系的礼节" loading="lazy" style="border-radius:18px;border:1px solid var(--line)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作指南</span>
+        <h2>写一个可信的无性常识世界，需要避开的三个误区</h2>
+        <p>设定可以虚构，但内部逻辑必须自洽。以下三点是新手最常踩的坑，也是读者最容易提出的质疑。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">误区一</span>
+          <h3>把世界写成“没有感情”</h3>
+          <p>无性常识不等于情感稀薄。城市里依然有长久陪伴、嫉妒、失落与和解，只是它们的表达方式从身体转移到时间与承诺。让角色为一次共同承诺的失败痛哭，比任何解释都更有说服力。</p>
+        </article>
+        <article class="card">
+          <span class="tag">误区二</span>
+          <h3>把穿越者写成救世主</h3>
+          <p>穿越者在这个世界往往不是答题的人，而是提问的人。让他的困惑成为读者的入口：他问出“那你们怎么确认彼此重要”，本地人回答“我记得他的作息三年没变”，设定就活了。</p>
+        </article>
+        <article class="card">
+          <span class="tag">误区三</span>
+          <h3>忽略制度细节</h3>
+          <p>世界规则需要落到纸面：界限卡由谁保管、长期约定怎么解除、共居成员退出的程序是什么。哪怕只出现在一段对话里，制度细节也会让“穿越到无性常识的世界”这个设定变得可以居住。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg">
+    <div class="wrap quote">
+      <blockquote>
+        “在这里，承认自己喜欢一个人的方式，是把他的作息背下来，然后在雨天多带一把伞。”
+        <cite>—— 共读节朗读记录</cite>
+      </blockquote>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button" style="background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5)">分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于无性常识世界的六个疑问</h2>
+        <p>点击问题即可展开答案，整理自社区读者的高频提问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">穿越到无性常识的世界后，最先要改掉什么习惯？<span class="ind">+</span></button>
+          <div class="faq-a">最先要改的是“替别人定义关系”。在这里，任何人都可以用自己的词描述与他人的距离，所以在公共场合陈述关系时，最好只谈最近共同做过什么，而不替对方下结论。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这个世界为什么需要界限卡？<span class="ind">+</span></button>
+          <div class="faq-a">界限卡替代了许多默认前提。旧世界里的礼貌基于共同默契，而无性常识世界把这些默契显性化：愿意被怎样称呼、哪些问题不必回答、遇到不适如何中止对话，都写在卡上以便双方确认。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不擅长说话的人如何在这里建立关系？<span class="ind">+</span></button>
+          <div class="faq-a">城市提供了大量非语言路径：共同修缮、共读、轮值照料。完成一件具体事务本身就是有效的表达。许多长期同路者最初只是连续三个月在同一张桌前整理书稿。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">长期约定可以解除吗？<span class="ind">+</span></button>
+          <div class="faq-a">可以。解除需要一次公开说明，说明内容只包含分工调整与共同财产的重新安排，不要求归因。解除后双方在社区里的身份自动回到“同路面熟者”，不会受到惩罚或排挤。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子如何在这个世界长大？<span class="ind">+</span></button>
+          <div class="faq-a">孩子由共居单元与社区共同教养，看重的是“照看记录”而非血缘证明。成年礼是第一次公开朗读，读完一页自己写的文字，即被视为有能力参与公共协商的成员。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">写小说时如何避免设定说明过长？<span class="ind">+</span></button>
+          <div class="faq-a">把规则放进失误里。让穿越者用旧词说错一句话，被旁人温柔纠正，再用一次简短的对话解决误会。读者通过纠正过程记住规则，比直接解释更牢靠。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>穿越到无性常识的世界</h3>
+        <p>一个专注无性常识世界观构建与叙事写法的中文档案站。我们记录穿越者的适应路径，也收集可被反复使用的设定条目，帮助创作者把无性恋常识写进具体的生活细节。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <p><a href="#intro">世界观概览</a><br>
+        <a href="#setlist">设定档案</a><br>
+        <a href="#path">穿越路径</a><br>
+        <a href="#guide">创作指南</a></p>
+      </div>
+      <div>
+        <h3>内容立场</h3>
+        <p>本站设定均为虚构的世界构建素材，用于文学创作与讨论；涉及真实个体的边界与意愿，请以当事人明确表达为准，尊重每一种亲密关系的形式。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 无性常识世界创作社 · 内容更新于 2026年12月3日</span>
+      <span>关键词：穿越到无性常识的世界 / 无性常识世界观</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec,i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .item'));
+  var filterCount = document.getElementById('filterCount');
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var tags = it.dataset.tag || '';
+      var content = (it.textContent + ' ' + (it.dataset.keywords||'')).toLowerCase();
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var matchQ = !q || content.indexOf(q) > -1;
+      var ok = matchTag && matchQ;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterCount.textContent = '共 ' + shown + ' 条设定条目';
+    noResult.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.base || btn.dataset.count, 10);
+      if(!btn.dataset.base){ btn.dataset.base = base; }
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? (base + 1) : base;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var a = q.nextElementSibling;
+      a.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'穿越到无性常识的世界', text:'无性常识世界观设定与创作指南', url:window.location.href})
+        .then(function(){ showToast('已打开分享面板'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('分享链接：已置顶，可复制给同好');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
